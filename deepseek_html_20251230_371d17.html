@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LandHub | Find Your Perfect Property</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-mountain"></i> LandHub</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#"><i class="fas fa-search"></i> Buy Land</a></li>
+                <li><a href="#"><i class="fas fa-dollar-sign"></i> Sell Land</a></li>
+                <li><a href="#"><i class="fas fa-newspaper"></i> Resources</a></li>
+                <li><a href="#"><i class="fas fa-question-circle"></i> About</a></li>
+                <li><a href="#"><i class="fas fa-phone"></i> Contact</a></li>
+                <li><a href="#" class="btn-login"><i class="fas fa-user"></i> Sign In</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Find Your Perfect Piece of Land</h1>
+            <p>Discover thousands of land listings across the country</p>
+            
+            <div class="search-box">
+                <div class="search-tabs">
+                    <button class="tab active" data-tab="buy">Buy Land</button>
+                    <button class="tab" data-tab="sell">Sell Land</button>
+                    <button class="tab" data-tab="research">Research</button>
+                </div>
+                
+                <div class="search-form">
+                    <div class="input-group">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <input type="text" placeholder="City, State, or ZIP" id="location">
+                    </div>
+                    
+                    <div class="input-group">
+                        <i class="fas fa-dollar-sign"></i>
+                        <select id="price-range">
+                            <option value="">Any Price</option>
+                            <option value="0-50000">Under $50,000</option>
+                            <option value="50000-100000">$50,000 - $100,000</option>
+                            <option value="100000-250000">$100,000 - $250,000</option>
+                            <option value="250000-500000">$250,000 - $500,000</option>
+                            <option value="500000+">$500,000+</option>
+                        </select>
+                    </div>
+                    
+                    <div class="input-group">
+                        <i class="fas fa-expand-arrows-alt"></i>
+                        <select id="acreage">
+                            <option value="">Any Size</option>
+                            <option value="0-5">Under 5 acres</option>
+                            <option value="5-20">5 - 20 acres</option>
+                            <option value="20-100">20 - 100 acres</option>
+                            <option value="100+">100+ acres</option>
+                        </select>
+                    </div>
+                    
+                    <button class="btn-search">
+                        <i class="fas fa-search"></i> Search
+                    </button>
+                </div>
+            </div>
+            
+            <div class="quick-links">
+                <span>Popular:</span>
+                <a href="#">Texas Land</a>
+                <a href="#">Colorado Ranches</a>
+                <a href="#">Florida Waterfront</a>
+                <a href="#">California</a>
+                <a href="#">Hunting Land</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Listings -->
+    <section class="featured-listings">
+        <div class="container">
+            <h2>Featured Land Listings</h2>
+            <div class="listings-grid" id="listings-container">
+                <!-- Listings will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2>Why Choose LandHub?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <h3>Largest Inventory</h3>
+                    <p>Access to thousands of land listings nationwide</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Market Insights</h3>
+                    <p>Comprehensive data and market analysis</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Expert Network</h3>
+                    <p>Connect with land specialists and brokers</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Secure Transactions</h3>
+                    <p>Safe and transparent buying process</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-mountain"></i> LandHub</h3>
+                    <p>Your trusted partner in land investment and ownership since 2024.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Buy Land</a></li>
+                        <li><a href="#">Sell Land</a></li>
+                        <li><a href="#">Land Valuation</a></li>
+                        <li><a href="#">Market Reports</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Land Buying Guide</a></li>
+                        <li><a href="#">Financing Options</a></li>
+                        <li><a href="#">Zoning Laws</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@landhub.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Land Street, USA</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LandHub. All rights reserved.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

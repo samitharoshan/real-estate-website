@@ -1,0 +1,6 @@
+real-estate-website/
+├── index.html
+├── style.css
+├── script.js
+├── images/ (for your images)
+└── README.md
